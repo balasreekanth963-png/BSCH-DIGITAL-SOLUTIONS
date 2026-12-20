@@ -4,7 +4,7 @@ export const metadata = { title: 'BSCH Digital Solutions', description: 'Customi
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en"><body>
-      <nav><b>BSCH Digital Solutions</b><Link href="/">Home</Link><Link href="/enquiry">Build your application</Link><Link href="/book-demo">Book a demo</Link><Link href="/login">Staff login</Link></nav>
+      <nav><b>BSCH Digital Solutions</b><Link href="/">Home</Link><Link href="/enquiry">Build your application</Link><Link href="/book-demo">Book a demo</Link><Link href="/demo">Demos</Link><Link href="/admin">CRM</Link><Link href="/login">Login</Link></nav>
       {children}
     </body></html>
   );
