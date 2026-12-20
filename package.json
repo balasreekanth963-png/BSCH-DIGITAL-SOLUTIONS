@@ -1,4 +1,4 @@
 {"name":"bsch-digital-solutions","version":"0.1.0","private":true,
 "scripts":{"dev":"next dev","build":"next build","start":"next start"},
-"dependencies":{"next":"15.1.6","react":"19.0.0","react-dom":"19.0.0","@supabase/ssr":"0.5.2","@supabase/supabase-js":"2.47.10"},
+"dependencies":{"next":"15.5.31","react":"19.0.9","react-dom":"19.0.9","@supabase/ssr":"0.12.7","@supabase/supabase-js":"2.120.1"},
 "devDependencies":{"typescript":"5.7.3","@types/node":"22.10.7","@types/react":"19.0.8","@types/react-dom":"19.0.3"}}
