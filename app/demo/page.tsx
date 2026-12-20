@@ -4,6 +4,6 @@ export default function Demos() {
     <div className="grid">
       <div className="card"><h3>School management</h3><p>Students, attendance, fees. Fictional data.</p><Link className="btn" href="/demo/school">Open</Link></div>
       <div className="card"><h3>College management</h3><p>Departments, courses, students, faculty. Fictional data.</p><Link className="btn" href="/demo/college">Open</Link></div>
-      <div className="card"><h3>Retail management</h3><p>Coming in Phase 3.</p></div>
+      <div className="card"><h3>Retail management</h3><p>Products, stock, sales. Fictional data.</p><Link className="btn" href="/demo/retail">Open</Link></div>
     </div><p>Demos open for logged-in BSCH staff only for now.</p></main>);
 }
